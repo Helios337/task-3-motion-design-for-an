@@ -1,0 +1,5 @@
+- [x] Acquire and inspect source media — verify with ffprobe.
+- [x] Define reusable motion timeline and captions — verify JSON validation.
+- [x] Implement 16:9 and 9:16 compositor — verify test render.
+- [x] Render both deliverables — verify codecs, dimensions, duration.
+- [x] Inspect representative frames — verify safe areas, contrast, and hierarchy.

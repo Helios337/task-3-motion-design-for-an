@@ -1,0 +1,19 @@
+{
+  "title": "India's banking comeback",
+  "subtitle": "The cleanup is done. The deposit war is next.",
+  "segments": [
+    {"start": 0.00, "end": 4.56, "caption": "Everyone thinks banking is boring,\nbut India's banks just pulled off one of the biggest financial comebacks in decades.", "card": "THE COMEBACK"},
+    {"start": 4.56, "end": 9.36, "caption": "Remember the bad loan crisis?\nThat era is basically over.", "card": "BAD LOANS ↓"},
+    {"start": 10.00, "end": 16.16, "caption": "NPLs are at a 10-year low — around 2.8%.\nThat's a massive cleanup of the system.", "card": "2.8%  •  10-YEAR LOW", "metric": "2.8%"},
+    {"start": 16.72, "end": 21.52, "caption": "But that's not even the exciting part.\nCredit demand is exploding.", "card": "CREDIT DEMAND ↑"},
+    {"start": 21.52, "end": 25.52, "caption": "People are buying homes, cars,\nand businesses are expanding fast.", "card": "REAL ECONOMY"},
+    {"start": 26.24, "end": 31.52, "caption": "We see close to 15% growth.\nThe biggest banks are reporting record profits.", "card": "15% GROWTH", "metric": "15%"},
+    {"start": 31.52, "end": 37.12, "caption": "State Bank of India, ICICI Bank and Axis Bank\nare keeping risks under control.", "card": "PROFITS ↑  •  RISK ↓"},
+    {"start": 37.84, "end": 43.68, "caption": "Here's the twist. Everyone wants loans,\nbut fewer people are parking money in savings accounts.", "card": "THE TWIST"},
+    {"start": 43.68, "end": 48.88, "caption": "Banks are competing hard for deposits.\nThat quietly puts pressure on their margins.", "card": "DEPOSIT PRESSURE", "metric": "MARGINS"},
+    {"start": 49.60, "end": 55.04, "caption": "This is the real battle to watch right now.", "card": "THE DEPOSIT WAR"},
+    {"start": 55.76, "end": 61.92, "caption": "What matters going forward?\nNot just growth — stable, low-cost deposits.", "card": "WHAT MATTERS NEXT"},
+    {"start": 61.92, "end": 68.80, "caption": "ICICI Bank and Kotak Mahindra Bank\nare better positioned to win this deposit war.", "card": "POSITIONED TO WIN"},
+    {"start": 68.80, "end": 76.00, "caption": "India's banking sector moved from cleaning up to earning big.\nThis is the backbone powering India's growth story.", "card": "FROM CLEANUP → EARNING BIG"}
+  ]
+}

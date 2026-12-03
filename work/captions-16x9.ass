@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Caption,Arial,42,&H00F5F7F2,&H00F5F7F2,&HCC0B0D10,&H000B0D10,1,0,0,0,100,100,0,0,1,3,0,2,72,72,86,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:04.56,Caption,,0,0,0,,{\fad(180,180)}Everyone thinks banking is boring,\Nbut India's banks just pulled off one of the biggest financial comebacks in decades.
+Dialogue: 0,0:00:04.56,0:00:09.36,Caption,,0,0,0,,{\fad(180,180)}Remember the bad loan crisis?\NThat era is basically over.
+Dialogue: 0,0:00:10.00,0:00:16.16,Caption,,0,0,0,,{\fad(180,180)}NPLs are at a 10-year low — around 2.8%.\NThat's a massive cleanup of the system.
+Dialogue: 0,0:00:16.72,0:00:21.52,Caption,,0,0,0,,{\fad(180,180)}But that's not even the exciting part.\NCredit demand is exploding.
+Dialogue: 0,0:00:21.52,0:00:25.52,Caption,,0,0,0,,{\fad(180,180)}People are buying homes, cars,\Nand businesses are expanding fast.
+Dialogue: 0,0:00:26.24,0:00:31.52,Caption,,0,0,0,,{\fad(180,180)}We see close to 15% growth.\NThe biggest banks are reporting record profits.
+Dialogue: 0,0:00:31.52,0:00:37.12,Caption,,0,0,0,,{\fad(180,180)}State Bank of India, ICICI Bank and Axis Bank\Nare keeping risks under control.
+Dialogue: 0,0:00:37.84,0:00:43.68,Caption,,0,0,0,,{\fad(180,180)}Here's the twist. Everyone wants loans,\Nbut fewer people are parking money in savings accounts.
+Dialogue: 0,0:00:43.68,0:00:48.88,Caption,,0,0,0,,{\fad(180,180)}Banks are competing hard for deposits.\NThat quietly puts pressure on their margins.
+Dialogue: 0,0:00:49.60,0:00:55.04,Caption,,0,0,0,,{\fad(180,180)}This is the real battle to watch right now.
+Dialogue: 0,0:00:55.76,0:01:01.92,Caption,,0,0,0,,{\fad(180,180)}What matters going forward?\NNot just growth — stable, low-cost deposits.
+Dialogue: 0,0:01:01.92,0:01:08.80,Caption,,0,0,0,,{\fad(180,180)}ICICI Bank and Kotak Mahindra Bank\Nare better positioned to win this deposit war.
+Dialogue: 0,0:01:08.80,0:01:16.00,Caption,,0,0,0,,{\fad(180,180)}India's banking sector moved from cleaning up to earning big.\NThis is the backbone powering India's growth story.
